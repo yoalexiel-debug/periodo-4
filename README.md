@@ -11,3 +11,5 @@ LENGUAJES DE PROGRAMACION III
   Se trata de un programa de solicitud de datos basicos para ingresar donde solicitamos nombre, edad, fecha de naciniebto y carrera que se cursara.
 
 * Se inicia un proyecto nuevo con Windows forms con C# para ingresar un formulario de expediente de alumno.
+
+-Se crea un programa básico de Windows Form con Menu desplegable y diferentes formularios para cada opcion del menu.(MayraEdithMOrenoOrtiz_Actividad2.cs/.zip)
